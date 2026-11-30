@@ -1,0 +1,52 @@
+---
+permalink: /privacy.html
+---
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="{{ eleventy.generator }}">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var s = localStorage.getItem("color-scheme");
+      if (s === "light" || s === "dark") document.querySelector('meta[name="color-scheme"]').content = s;
+    } catch (e) {}
+  </script>
+  <title>Gizlilik politikası | Kupa26 Veri Rehberi</title>
+  <meta name="description" content="Kupa26 Veri Rehberi gizlilik politikası ve yerel tema depolama bilgisi.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: light-dark(#FFFFFF, #181818);
+      --border: light-dark(#E0E0E0, #313131);
+      --text: light-dark(#181818, #FAFAFA);
+      --muted: light-dark(#525252, #D4D4D4);
+    }
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) { color-scheme: dark; }
+    :root:has(> head > meta[name="color-scheme"][content="light"]) { color-scheme: light; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: 'Geist', ui-sans-serif, system-ui, -apple-system, sans-serif;
+      padding: 48px 24px;
+    }
+    main { max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+    h1 { font-size: 36px; line-height: 40px; font-weight: 600; margin: 0; }
+    p { font-size: 16px; line-height: 24px; color: var(--muted); margin: 0; }
+    a { color: var(--text); font-weight: 500; }
+    hr { border: 0; border-top: 1px solid var(--border); width: 100%; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="./">← Ana sayfaya dön</a></p>
+    <h1>Gizlilik politikası</h1>
+    <p>Bu demo site hiçbir izleyici çerez, reklam ağı veya üçüncü taraf analitik betiği çalıştırmaz.</p>
+    <p>Aydınlık veya karanlık tema tercihiniz yalnızca tarayıcınızın yerel depolama alanında (localStorage) saklanır ve herhangi bir sunucuya gönderilmez.</p>
+    <p>Rehber formu istemci tarafında doğrulama örneği sunar; girdiğiniz eposta adresi bu demoda harici bir sunucuya iletilmez.</p>
+    <hr>
+    <p><a href="terms.html">Kullanım koşulları</a></p>
+  </main>
+</body>
+</html>

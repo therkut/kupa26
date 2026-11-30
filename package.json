@@ -1,0 +1,14 @@
+{
+  "name": "kupa26",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "2026 FIFA Dünya Kupası açık veri rehberi (Eleventy + Speedlify 400/400)",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  }
+}
